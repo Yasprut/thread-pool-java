@@ -1,0 +1,6 @@
+name: itmo-thread
+
+services:
+  pool:
+    build: .
+    network_mode: none
